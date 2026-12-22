@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4dc">
+  <title>びわけん育成ゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#fff4dc">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
+<body>
+  <main class="game">
+    <header>
+      <h1>びわけんのおへや</h1>
+      <p>今日も一緒に過ごそう！</p>
+    </header>
+
+    <section class="character">
+      <div class="character-face">
+  <img src="images/character.png" alt="びわけん">
+</div>
+      <h2>びわけん</h2>
+      <p id="message">こんにちは！いっぱい遊ぼうね！</p>
+    </section>
+
+    <section class="status">
+      <h2>ステータス</h2>
+      <p>おなか <span id="hunger">80</span></p>
+      <div class="bar"><div id="hungerBar" class="fill" style="width:80%"></div></div>
+      <p>元気 <span id="energy">80</span></p>
+      <div class="bar"><div id="energyBar" class="fill" style="width:80%"></div></div>
+      <p>ごきげん <span id="mood">80</span></p>
+      <div class="bar"><div id="moodBar" class="fill" style="width:80%"></div></div>
+    </section>
+
+    <section class="actions">
+      <h2>お世話する</h2>
+      <button id="feed">🍚 ごはん</button>
+      <button id="play">⚽ あそぶ</button>
+      <button id="rest">💤 ねる</button>
+    </section>
+
+    <footer>びわけん育成ゲーム 開発版</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

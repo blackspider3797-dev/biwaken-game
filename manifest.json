@@ -1,0 +1,12 @@
+
+{
+  "name": "びわけん育成ゲーム",
+  "short_name": "びわけん",
+  "description": "びわけんと一緒に過ごす育成ゲーム",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4dc",
+  "theme_color": "#fff4dc",
+  "orientation": "portrait"
+}
